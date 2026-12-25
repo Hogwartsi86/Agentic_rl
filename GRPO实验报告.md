@@ -1,5 +1,5 @@
 ### 一、 核心指标汇总
-![[Pasted image 20261225224646.png]]
+<img width="1433" height="801" alt="image" src="https://github.com/user-attachments/assets/67a76d00-7a19-432b-8d48-5faad3267b6a" />
 
 |**指标**|**importance_sampling**|**ppo**|**cispo**|
 |---|---|---|---|
