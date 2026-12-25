@@ -1,5 +1,6 @@
 ### 一、 实验核心指标汇总
-![[Pasted image 20261225224539.png]]
+<img width="2528" height="1170" alt="image" src="https://github.com/user-attachments/assets/ab8e3143-9d7b-4d6c-b03a-03057f525bee" />
+
 
 |**指标**|**数值 / 统计结果**|**说明**|
 |---|---|---|
