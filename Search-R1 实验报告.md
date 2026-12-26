@@ -18,8 +18,8 @@
     
 
 ## 三、 训练过程分析（Step 1–20）
+<img width="2535" height="1263" alt="image" src="https://github.com/user-attachments/assets/3ab672b6-fbd2-4293-9c44-f3fd0d72e1ea" />
 
-![[屏幕截图 2026-12-26 230822.png]]
 ### 3.1 阶段统计
 
 |**阶段**|**平均 mean_reward**|**平均 correct_rate**|**平均 mean_search_calls**|**趋势观察**|
@@ -48,7 +48,8 @@
 |Macro Exact Match|34.3%|48.6%|**+14.3 pp**|固定 70 题，同 DeepSeek 后端<br>|
 |Valid Answer Format Rate|~78.6%（反推）|98.6%|**+20.0 pp**|输出格式规范化效果显著<br>|
 |Search Success Rate|100%|100%|0.0 pp|检索链路可用性稳定|
-![[deepseek_api_base_vs_step30.png]]
+<img width="3762" height="2003" alt="image" src="https://github.com/user-attachments/assets/b22acdc6-43f9-4492-ad02-24133da2e0f7" />
+
 ### 图表审阅建议（`deepseek_api_base_vs_step30.jpg`）
 
 - **优点**：核心结论标注清晰，对比了同一后端下的 EM 与格式合规率。
